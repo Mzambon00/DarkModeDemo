@@ -1,0 +1,38 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Dark Mode Demo</h1>
+        <p>Este é um exemplo de tema claro/escuro com persistência no localStorage.</p>
+        
+        <div class="cards">
+            <div class="card">
+                <h3>Card 1</h3>
+                <p>Conteúdo de exemplo para demonstrar o tema escuro.</p>
+            </div>
+            <div class="card">
+                <h3>Card 2</h3>
+                <p>Bordas, fundos e textos se adaptam automaticamente.</p>
+            </div>
+            <div class="card">
+                <h3>Card 3</h3>
+                <p>Transições suaves de 0.3s em todas as mudanças.</p>
+            </div>
+        </div>
+
+        <button id="resetThemeBtn" class="btn-secondary">🔄 Resetar para tema claro</button>
+    </div>
+
+    <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">
+        🌙
+    </button>
+
+    <script src="app.js"></script>
+</body>
+</html>
